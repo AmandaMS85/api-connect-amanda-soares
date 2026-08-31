@@ -22,4 +22,4 @@ Esta é uma API RESTful minimalista desenvolvida em Python para gerenciamento b�
 
 1. **Clonar o repositório:**
    ```bash
-   git clone [https://github.com/seu-usuario/api-connect-amanda-soares.git](https://github.com/seu-usuario/api-connect-amanda-soares.git)
+   git clone [https://github.com/AMANDAMS85/api-connect-amanda-soares.git](https://github.com/AMANDAMS85/api-connect-amanda-soares.git)
